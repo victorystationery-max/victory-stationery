@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Victory Stationery & Internet Café Katesh, Manyara - Printing, photocopy, vifaa vya ofisi na shule, graphic design, binding, na huduma za mtandaoni (NIDA, RITA, TRA, Vyuo).">
+  <title>Victory Stationery & Internet Café | Katesh, Manyara</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #1e293b;
+      --accent: #e11d48;
+      --accent-hover: #be123c;
+      --gold: #f59e0b;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+      --blue: #2563eb;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+    }
+
+    * { box-sizing: border-box; scroll-behavior: smooth; margin: 0; padding: 0; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Top Promo Bar */
+    .top-bar {
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      padding: 8px 15px;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 5%;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-weight: 900;
+      color: var(--primary);
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 14.5px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: 50px;
+      font-size: 14px !important;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent) !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at top right, #1e293b, #0f172a 75%);
+      color: #fff;
+      text-align: center;
+      padding: 85px 20px 95px;
+      position: relative;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      font-weight: 800;
+      max-width: 850px;
+      margin: 0 auto 18px;
+      line-height: 1.18;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 32px;
+      font-size: 17.5px;
+      color: #cbd5e1;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 15px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.3);
+      transition: all 0.25s ease;
+    }
+
+    .btn:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(22, 163, 74, 0.4);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      color: var(--primary);
+      border-color: #fff;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      max-width: 1020px;
+      margin: -38px auto 0;
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+      position: relative;
+      z-index: 10;
+      border: 1px solid #f1f5f9;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 5px 10px;
+    }
+
+    .trust-icon {
+      font-size: 28px;
+      background: #fff1f2;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .trust-item h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .trust-item p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Sections General */
+    .section {
+      padding: 70px 20px;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 45px;
+    }
+
+    .section-tag {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* Services Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--gold));
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 20px 35px rgba(15, 23, 42, 0.08);
+      border-color: transparent;
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      font-size: 36px;
+      width: 64px;
+      height: 64px;
+      background: #f8fafc;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      border: 1px solid #f1f5f9;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      margin-bottom: 20px;
+    }
+
+    .card-list {
+      list-style: none;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .card-list li {
+      font-size: 13.5px;
+      color: #475569;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-list li::before {
+      content: "✓";
+      color: var(--whatsapp);
+      font-weight: bold;
+    }
+
+    .btn-card {
+      display: block;
+      text-align: center;
+      background: #f1f5f9;
+      color: var(--primary);
+      padding: 12px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+
+    .card:hover .btn-card {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-card:hover {
+      background: var(--accent) !important;
+      color: #fff !important;
+    }
+
+    /* Internet Cafe Section */
+    .cafe-section {
+      background: #fff;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 70px 20px;
+    }
+
+    .cafe-inner {
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    .cafe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .cafe-card {
+      background: var(--bg-light);
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 26px 22px;
+      transition: all 0.25s ease;
+    }
+
+    .cafe-card:hover {
+      border-color: var(--blue);
+      background: #fff;
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .cafe-badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+
+    .cafe-card h3 {
+      font-size: 18.5px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .cafe-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .cafe-link {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cafe-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Pricing Section */
+    .pricing-container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      border-radius: 22px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .pricing-table th {
+      background: var(--primary);
+      color: #fff;
+      padding: 16px 22px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .pricing-table td {
+      padding: 15px 22px;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 15px;
+    }
+
+    .pricing-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pricing-table tr:hover td {
+      background: #f8fafc;
+    }
+
+    .price-tag {
+      font-weight: 800;
+      color: var(--accent);
+      background: #fff1f2;
+      padding: 4px 12px;
+      border-radius: 8px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    .pricing-note {
+      background: #f8fafc;
+      padding: 16px 22px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* Special Promo Banner */
+    .promo-banner {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border-radius: 24px;
+      padding: 45px 35px;
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      margin-top: 50px;
+    }
+
+    .promo-text {
+      max-width: 600px;
+    }
+
+    .promo-text h3 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .promo-text h3 span {
+      color: var(--gold);
+    }
+
+    .promo-text p {
+      color: #cbd5e1;
+      font-size: 15.5px;
+    }
+
+    /* Contact & Location Section */
+    .contact-wrapper {
+      background: #fff;
+      border-top: 1px solid #e2e8f0;
+      padding: 70px 20px;
+    }
+
+    .contact-container {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+      align-items: center;
+    }
+
+    .info-card {
+      background: var(--bg-light);
+      padding: 32px;
+      border-radius: 20px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 22px;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-emoji {
+      font-size: 24px;
+      background: #fff;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      flex-shrink: 0;
+    }
+
+    .info-item h4 {
+      font-size: 16px;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .info-item p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    .cta-box {
+      text-align: center;
+      padding: 35px 25px;
+      background: linear-gradient(135deg, #fff1f2, #fff);
+      border: 2px dashed #fda4af;
+      border-radius: 20px;
+    }
+
+    .cta-box h3 {
+      font-size: 24px;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .cta-box p {
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      font-size: 15px;
+    }
+
+    /* Floating WhatsApp Button */
+    .float-wa {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 14px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      box-shadow: 0 8px 25px rgba(22, 163, 74, 0.45);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 999;
+      transition: transform 0.2s;
+    }
+
+    .float-wa:hover {
+      transform: scale(1.05);
+      background: var(--whatsapp-hover);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary);
+      color: #94a3b8;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 31px; }
+      .hero p { font-size: 15.5px; }
+      .trust-strip { margin: -25px 15px 0; grid-template-columns: 1fr; gap: 14px; }
+      nav { flex-direction: column; gap: 12px; padding: 14px 15px; }
+      .nav-links { gap: 12px; flex-wrap: wrap; justify-content: center; }
+      .promo-banner { text-align: center; justify-content: center; padding: 30px 20px; }
+      .pricing-table th, .pricing-table td { padding: 12px 14px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement -->
+  <div class="top-bar">
+    🚀 Huduma ya Haraka Katesh! Tuma kazi yako WhatsApp au fanya maombi ya mtandaoni bila foleni.
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home" class="logo">VICTORY <span>STATIONERY</span></a>
+    <div class="nav-links">
+      <a href="#home">Nyumbani</a>
+      <a href="#huduma">Stationery</a>
+      <a href="#internet-cafe">Internet Café</a>
+      <a href="#bei">Orodha ya Bei</a>
+      <a href="#mawasiliano" class="nav-cta">Tuwasiliane</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="badge">📍 Katesh Mjini • Wilaya ya Hanang, Manyara</div>
+    <h1>Kituo Chako Kamili cha <span>Stationery, Printing & Internet Café</span></h1>
+    <p>Tunakuletea huduma za printing zenye ubora, vifaa imara vya shule na ofisi, graphic design za kisasa, pamoja na usaidizi wa uhakika wa huduma zote za mtandaoni.</p>
+    <div class="hero-buttons">
+      <a class="btn" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma.">💬 Agiza Kupitia WhatsApp</a>
+      <a class="btn btn-outline" href="tel:+255683012347">📞 Piga: 0683 012 347</a>
+    </div>
+  </section>
+
+  <!-- Trust / Value Strip -->
+  <div class="trust-strip">
+    <div class="trust-item">
+      <div class="trust-icon">⚡</div>
+      <div>
+        <h4>Huduma ya Haraka</h4>
+        <p>Kazi yako inakamilika kwa wakati bila kuchelewa.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">🌐</div>
+      <div>
+        <h4>Intaneti Yenye Kasi</h4>
+        <p>Maombi ya serikali na vyuo yanakamilika papo hapo.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">💰</div>
+      <div>
+        <h4>Bei Nafuu & Wazi</h4>
+        <p>Punguzo maalum kwa shule, ofisi na kazi nyingi.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">📲</div>
+      <div>
+        <h4>Tuma Faili Mtandaoni</h4>
+        <p>Tuma PDF au Word WhatsApp, njoo kuchukua tu.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stationery & Printing Services Section -->
+  <section id="huduma" class="section">
+    <div class="section-header">
+      <span class="section-tag">Stationery & Printing</span>
+      <h2>Huduma Zetu za Duka</h2>
+      <p>Tunahudumia wanafunzi, walimu, wafanyabiashara, na taasisi mbalimbali kwa ubora wa hali ya juu.</p>
+    </div>
+
+    <div class="grid">
+      <!-- Card 1 -->
+      <div class="card">
+        <div>
+          <div class="card-icon">🖨️</div>
+          <h3>Printing & Photocopy</h3>
+          <p>Uchapishaji safi na wenye mwonekano mzuri kwa nyaraka zako zote muhimu.</p>
+          <ul class="card-list">
+            <li>Printing Rangi & Nyeusi (A4 & A3)</li>
+            <li>Photocopy za haraka (kazi nyingi)</li>
+            <li>Scanning ya vyeti na nyaraka (PDF/JPG)</li>
+          </ul>
+        </div>
+        <a class="btn-card" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma%20ya%20Printing%20/%20Photocopy.">Agiza Huduma Hii →</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div>
+          <div class="card-icon">✏️</div>
+          <h3>Vifaa vya Stationery</h3>
+          <p>Tunauza vifaa vya rejareja na jumla kwa wanafunzi na maofisi.</p>
+          <ul class="card-list">
+            <li>Ream papers, madaftari & counter books</li>
+            <li>Kalamu, faili, bahasha & gundi</li>
+            <li>Vifaa vyote vya maandalizi ya shule</li>
+          </ul>
+        </div>
+        <a class="btn-card" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20kuulizia%20vifaa%20vya%20Stationery.">Ulizia Vifaa →</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div>
+          <div class="card-icon">🎨</div>
+          <h3>Graphic Design</h3>
+          <p>Tunaipa biashara au shughuli yako muonekano wa kipekee na wa kisasa.</p>
+          <ul class="card-list">
+            <li>Logo, Business Cards & Risiti</li>
+            <li>Kadi za harusi, send-off & mialiko</li>
+            <li>Mabango, vyeti & matangazo ya mitandao</li>
+          </ul>
+        </div>
+        <a class="btn-card" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20kutengenezewa%20Graphic%20Design.">Weka Oda ya Design →</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div>
+          <div class="card-icon">📚</div>
+          <h3>Binding & Lamination</h3>
+          <p>Tunatunza na kulinda nyaraka zako zidumu kwa muda mrefu bila kuharibika.</p>
+          <ul class="card-list">
+            <li>Spiral Binding & Tape Binding</li>
+            <li>Lamination ya vyeti & vitambulisho</li>
+            <li>Kutengeneza vitabu & ripoti za miradi</li>
+          </ul>
+        </div>
+        <a class="btn-card" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma%20ya%20Binding%20/%20Lamination.">Agiza Huduma Hii →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internet Cafe & Online Services Section -->
+  <section id="internet-cafe" class="cafe-section">
+    <div class="cafe-inner">
+      <div class="section-header">
+        <span class="section-tag" style="color: var(--blue);">Internet Café & Online Support</span>
+        <h2>Huduma za Mtandaoni (Online Services)</h2>
+        <p>Tunakusaidia kukamilisha maombi na usajili wa mifumo mbalimbali ya serikali, elimu, na biashara kwa usahihi na usiri mkubwa.</p>
+      </div>
+
+      <div class="cafe-grid">
+        <div class="cafe-card">
+          <span class="cafe-badge">Elimu & Vyuo</span>
+          <h3>🎓 Maombi ya Vyuo & HESLB</h3>
+          <p>Tunafanya maombi ya vyuo vya kati (NACTVET), vyuo vikuu (TCU), mikopo ya wanafunzi (HESLB), na kuangalia matokeo (NECTA).</p>
+          <a class="cafe-link" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20msaada%20wa%20maombi%20ya%20Chuo%20/%20HESLB.">Pata Msaada →</a>
+        </div>
+
+        <div class="cafe-card">
+          <span class="cafe-badge">Usajili & Vitambulisho</span>
+          <h3>🪪 Huduma za RITA & NIDA</h3>
+          <p>Maombi ya vyeti vya kuzaliwa na vifo (RITA e-Huduma), uhakiki wa vyeti, na ujazaji wa fomu za kitambulisho cha Taifa (NIDA).</p>
+          <a class="cafe-link" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma%20ya%20RITA%20au%20NIDA.">Pata Msaada →</a>
+        </div>
+
+        <div class="cafe-card">
+          <span class="cafe-badge">Kodi & Biashara</span>
+          <h3>🏢 Huduma za TRA & BRELA</h3>
+          <p>Maombi ya TIN Number (binafsi na biashara), leseni za biashara (TAUSI), usajili wa majina ya biashara (BRELA), na Tax Clearance.</p>
+          <a class="cafe-link" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma%20ya%20TRA%20/%20BRELA%20/%20Leseni.">Pata Msaada →</a>
+        </div>
+
+        <div class="cafe-card">
+          <span class="cafe-badge">Ajira & Ofisi</span>
+          <h3>💼 Ajira Portal, CV & Email</h3>
+          <p>Uundaji wa akaunti na kutuma maombi ya kazi (Ajira Portal / TAMISEMI), kuandika CV za kisasa, barua za maombi, na kufungua Email.</p>
+          <a class="cafe-link" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20huduma%20ya%20Ajira%20Portal%20/%20CV.">Pata Msaada →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price List Section -->
+  <section id="bei" class="section">
+    <div class="section-header">
+      <span class="section-tag">Uwazi wa Gharama</span>
+      <h2>Orodha ya Bei Zetu (Makadirio)</h2>
+      <p>Bei zetu ni nafuu na zinaendana na bajeti yako. Kwa kazi nyingi (Bulk), tunatoa punguzo maalum.</p>
+    </div>
+
+    <div class="pricing-container">
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Aina ya Huduma</th>
+            <th>Maelezo</th>
+            <th>Bei (TZS)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Photocopy (Nyeusi)</strong></td>
+            <td>Kwa ukurasa mmoja (A4)</td>
+            <td><span class="price-tag">TZS 100</span></td>
+          </tr>
+          <tr>
+            <td><strong>Printing (Nyeusi - B&W)</strong></td>
+            <td>Kutoka kwenye Flash, Email au WhatsApp</td>
+            <td><span class="price-tag">TZS 200</span></td>
+          </tr>
+          <tr>
+            <td><strong>Printing ya Rangi (Color)</strong></td>
+            <td>Kwa ukurasa mmoja (inategemea rangi)</td>
+            <td><span class="price-tag">TZS 500 – 1,000</span></td>
+          </tr>
+          <tr>
+            <td><strong>Scanning ya Nyaraka</strong></td>
+            <td>Kwa ukurasa mmoja (PDF au Picha)</td>
+            <td><span class="price-tag">TZS 500</span></td>
+          </tr>
+          <tr>
+            <td><strong>Lamination</strong></td>
+            <td>Vitambulisho (ID) hadi Vyeti (A4)</td>
+            <td><span class="price-tag">TZS 1,000 – 2,000</span></td>
+          </tr>
+          <tr>
+            <td><strong>Spiral Binding</strong></td>
+            <td>Kulingana na unene wa kitabu/ripoti</td>
+            <td><span class="price-tag">TZS 2,000 – 5,000</span></td>
+          </tr>
+          <tr>
+            <td><strong>Typing (Uchapaji)</strong></td>
+            <td>Barua, CV, au nyaraka (kwa ukurasa)</td>
+            <td><span class="price-tag">TZS 1,000 – 2,000</span></td>
+          </tr>
+          <tr>
+            <td><strong>Huduma za Mtandaoni</strong></td>
+            <td>TIN, RITA, NIDA, Maombi ya Vyuo & Ajira</td>
+            <td><span class="price-tag">TZS 2,000 – 5,000</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="pricing-note">
+        <span>💡 <em>Kumbuka: Bei zinaweza kubadilika kidogo kulingana na ukubwa au wingi wa kazi.</em></span>
+        <a href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20naomba%20bei%20ya%20kazi%20nyingi%20(punguzo)." style="color: var(--accent); font-weight: 700; text-decoration: none;">Ulizia Punguzo la Kazi Nyingi →</a>
+      </div>
+    </div>
+
+    <!-- Special Promo Banner -->
+    <div class="promo-banner">
+      <div class="promo-text">
+        <h3>Je, Una Kazi Nyingi za <span>Shule, Chuo au Ofisi?</span></h3>
+        <p>Usipange foleni! Tutumie nyaraka zako (PDF au Word) kupitia WhatsApp sasa hivi. Tutaziandaa, tutaziprint na kuzifanyia binding kisha tutakujulisha zikiwa tayari kuchukuliwa.</p>
+      </div>
+      <a class="btn" href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nina%20faili%20nataka%20kunitumia%20kwa%20ajili%20ya%20kazi.">📎 Tuma Faili Sasa</a>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="mawasiliano" class="contact-wrapper">
+    <div class="section-header">
+      <span class="section-tag">Karibu Dukani</span>
+      <h2>Mahali Tulipo & Mawasiliano</h2>
+      <p>Tunapatikana kirahisi katikati ya mji wa Katesh. Karibu tukuhudumie!</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="info-card">
+        <div class="info-item">
+          <div class="info-emoji">📍</div>
+          <div>
+            <h4>Anwani Yetu</h4>
+            <p>Katesh Mjini, Mkabala na Upendano Guest House<br>Wilaya ya Hanang, Manyara, Tanzania</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-emoji">🕒</div>
+          <div>
+            <h4>Muda wa Kazi</h4>
+            <p>Jumatatu – Jumamosi: Saa 1:30 Asubuhi – Saa 2:00 Usiku</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-emoji">📞</div>
+          <div>
+            <h4>Simu & WhatsApp</h4>
+            <p><strong>0683 012 347</strong> (Inapatikana muda wote wa kazi)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-box">
+        <h3>Hujui Pa Kutokea?</h3>
+        <p>Bonyeza kitufe hapa chini kufungua ramani ya Google Maps ikuongoze moja kwa moja hadi mlangoni kwetu Katesh.</p>
+        <a class="btn" style="background: var(--primary);" href="https://www.google.com/maps/search/?api=1&query=Upendano+Guest+House+Katesh+Manyara+Tanzania" target="_blank">🗺️ Fungua Ramani (Google Maps)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/255683012347?text=Habari%20Victory%20Stationery,%20nahitaji%20msaada." class="float-wa" target="_blank">
+    💬 Chat Nasi
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <strong>Victory Stationery & Internet Café</strong> • Katesh, Hanang - Manyara. Haki zote zimehifadhiwa.</p>
+  </footer>
+
+</body>
+</html>
